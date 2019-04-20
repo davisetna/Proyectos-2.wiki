@@ -42,8 +42,13 @@ Se modificó la frecuencia del clock del CPU al máximo posible (9MHz) para opti
 
 **Etapa II**
 
-Para recibir por puerto serial en la PC, leer los datos, desentramar, graficar y hacer la interfaz se utilizó Processing, cuyo código llamado "osciloscopio" está adjuntado. Para obtener los dato por puerto serial processing tiene un comando 
+Para recibir por puerto serial en la PC, leer los datos, desentramar, graficar y hacer la interfaz se utilizó Processing, cuyo código llamado "osciloscopio" está adjuntado. Para obtener los dato por puerto serial processing tiene comandos que facilita esta acción.  Para la lectura de datos, se debía comprobar primero que el byte leído comenzara por 00 para poder proseguir, luego se almacenaba en arreglos temporales 
  
 
 **Etapa III**
 La última etapa del proyecto consiste en el circuito de protección que consta principalmente de un LM324, un 7434 y un regulador de 5V que permiten que las señales que le entran a la tarjeta no sobrepasen el voltaje que permite el micro (MC9S08QE128)
+
+# RESULTADOS
+
+
+# CONCLUSIONES
