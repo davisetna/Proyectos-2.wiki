@@ -1,6 +1,5 @@
 # Interfaz
 
-https://raw.githubusercontent.com/davisetna/Proyectos-2/master/se%C3%B1al%20sen%20100Hz%20caso%203.JPG
 https://github.com/davisetna/Proyectos-2/blob/master/Osciloscopio.JPG?raw=true
 Figura 1. Diseño final del Osciloscopio Digital. El botón activado para las escalas de tiempo y de voltaje estará resaltado por un círculo negro. Los canales pueden estar todos activados o todos desactivados, es decir, funcionan independientemente uno del otro, y se verán en la pantalla en caso de estar encendidos.
 
