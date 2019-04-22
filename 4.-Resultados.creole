@@ -1,4 +1,6 @@
 # Interfaz
+
+https://raw.githubusercontent.com/davisetna/Proyectos-2/master/se%C3%B1al%20sen%20100Hz%20caso%203.JPG
 https://github.com/davisetna/Proyectos-2/blob/master/Osciloscopio.JPG?raw=true
 Figura 1. Diseño final del Osciloscopio Digital. El botón activado para las escalas de tiempo y de voltaje estará resaltado por un círculo negro. Los canales pueden estar todos activados o todos desactivados, es decir, funcionan independientemente uno del otro, y se verán en la pantalla en caso de estar encendidos.
 
@@ -6,20 +8,20 @@ Figura 1. Diseño final del Osciloscopio Digital. El botón activado para las es
 # Escalas de tiempo
 
 https://github.com/davisetna/Proyectos-2/blob/master/se%C3%B1al%20sen%20100Hz%20caso%203.JPG?raw=true
-Figura 5. Escala de 100ms/div mostrando señal de 10Hz
+Figura 2. Escala de 100ms/div mostrando señal de 10Hz
 
 https://github.com/davisetna/Proyectos-2/blob/master/senal%20sen%20100Hz.JPG?raw=true
-Figura 6. Escala de 10ms/div mostrando señal de 100Hz
+Figura 3. Escala de 10ms/div mostrando señal de 100Hz
 
 https://github.com/davisetna/Proyectos-2/blob/master/senal%20sen%20100Hz%20caso%202.JPG?raw=true
-Figura 7. Escala de 1ms/div mostrando señal de 1kHz
+Figura 4. Escala de 1ms/div mostrando señal de 1kHz
 
 
 # Escalas de Voltaje
 
-Figura 2. Escala de 0.3V/div
+Figura 5. Escala de 0.3V/div
 
-Figura 3. Escala de 1V/div
+Figura 6. Escala de 1V/div
 
 https://github.com/davisetna/Proyectos-2/blob/master/senal%20sen%20100Hz.JPG?raw=true
-Figura 4. Escala de 3V/div
+Figura 7. Escala de 3V/div
